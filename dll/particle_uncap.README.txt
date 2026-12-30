@@ -1,0 +1,22 @@
+particle_uncap.dll / particle_uncap_x64.dll
+============================================
+Arma 3 x64 extension that removes the engine's hardcoded particle-cap ceilings
+(~18000 hard / ~16000 soft / ~19000 spawn budget globals).
+
+Loaded via callExtension as "particle_uncap" (the x64 game loads the _x64 file,
+so BOTH names must exist next to arma3_x64.exe).
+
+Commands:
+  "particle_uncap" callExtension ""             remove ceilings (globals -> 1e9)
+  "particle_uncap" callExtension "cap 100000"   set hard/soft ceilings to 100000
+  "particle_uncap" callExtension "report"       dry-run scan, writes nothing
+
+Used by the "b0s particle uncap" mod. Docs (paths relative to the Arma 3 root):
+  mods\particle_uncap\README.md
+  mods\particle_uncap\docs\particle_uncap.dll.md
+  mods\particle_uncap\docs\DEBUGGING.md
+
+Rebuild/reinstall the DLL (game closed):
+  python mods\particle_uncap\src\build.py
+After a game update breaks the auto-search:
+  python mods\particle_uncap\src\rederive.py

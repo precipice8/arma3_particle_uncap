@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pdb
+*.lib
+/src/particle_uncap.dll
+/src/test_cap_v2.exe
+/src/xrefs_cache_*.bin

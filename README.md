@@ -40,11 +40,11 @@ cooperating parts:
 - Arma 3 x64
 - `particle_uncap.dll` **and** `particle_uncap_x64.dll` in the Arma 3 root folder
   (next to `arma3_x64.exe`) — the x64 game loads the `_x64` variant
-- **CBA_A3** only for the in-game slider (optional)
+- **CBA_A3** only for the in-game slider (optional). Default limit is 64k
 
 ## Installation (prebuilt binaries included)
 
-1. Copy this folder to `Arma 3\mods\` (any folder name works)
+1. Copy this folder to `Arma 3\mods\particle_uncap`
 2. Copy `dll\particle_uncap.dll` and `dll\particle_uncap_x64.dll` to the Arma 3 root
 3. Enable **b0s particle uncap** in the launcher and launch
 
